@@ -1,0 +1,7 @@
+/.venv/
+/scrapings/
+/src/cookies.json
+/create_folders.sh
+/geckodriver
+/question-links.csv
+/question-links-temp.csv
